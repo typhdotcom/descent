@@ -1,5 +1,7 @@
-import Descent.Models.Square
-import Descent.Realization.FiniteGibbs
+module
+
+public import Descent.Models.Square
+public import Descent.Realization.FiniteGibbs
 
 /-!
 # The overlap realization
@@ -17,6 +19,8 @@ In the other direction, an explicit field on the square is the log-partition
 of no realization over any state carrier: its defect at the nondegenerate
 square is negative, and log-partition defects are nonnegative.
 -/
+
+@[expose] public section
 
 namespace Descent
 

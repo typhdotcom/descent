@@ -1,5 +1,7 @@
-import Descent.Core.Cube
-import Descent.Core.Gauge
+module
+
+public import Descent.Core.Cube
+public import Descent.Core.Gauge
 
 /-!
 # The order-3 defect and order separation
@@ -65,6 +67,8 @@ equivalence through order 4 is cumulative equivalence through order 3,
 and the order-4 datum is a function of the order-≤3 datum on every
 carrier.
 -/
+
+@[expose] public section
 
 namespace Descent
 

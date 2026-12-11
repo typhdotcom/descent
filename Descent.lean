@@ -1,26 +1,28 @@
-import Descent.Core.Context
-import Descent.Core.Cube
-import Descent.Core.Defect
-import Descent.Core.Field
-import Descent.Core.Gauge
-import Descent.Core.Hierarchy
-import Descent.Core.Higher
-import Descent.Geometry.Chambers
-import Descent.Geometry.Definiteness
-import Descent.Geometry.Kernels
-import Descent.Models.Arithmetic
-import Descent.Models.Chain
-import Descent.Models.Diamond
-import Descent.Models.DiamondCode
-import Descent.Models.Square
-import Descent.Realization.Amalgam
-import Descent.Realization.Envelope
-import Descent.Realization.FiniteGibbs
-import Descent.Realization.Incidence
-import Descent.Realization.Overlap
-import Descent.Realization.Realizable
-import Descent.Realization.Recognition
-import Descent.Realization.Restriction
-import Descent.Reconstruction.Normalization
-import Descent.Reconstruction.Restricted
-import Descent.Status
+module
+
+public import Descent.Core.Context
+public import Descent.Core.Cube
+public import Descent.Core.Defect
+public import Descent.Core.Field
+public import Descent.Core.Gauge
+public import Descent.Core.Hierarchy
+public import Descent.Core.Higher
+public import Descent.Geometry.Chambers
+public import Descent.Geometry.Definiteness
+public import Descent.Geometry.Kernels
+public import Descent.Models.Arithmetic
+public import Descent.Models.Chain
+public import Descent.Models.Diamond
+public import Descent.Models.DiamondCode
+public import Descent.Models.Square
+public import Descent.Realization.Amalgam
+public import Descent.Realization.Envelope
+public import Descent.Realization.FiniteGibbs
+public import Descent.Realization.Incidence
+public import Descent.Realization.Overlap
+public import Descent.Realization.Realizable
+public import Descent.Realization.Recognition
+public import Descent.Realization.Restriction
+public import Descent.Reconstruction.Normalization
+public import Descent.Reconstruction.Restricted
+public import Descent.Status

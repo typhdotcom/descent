@@ -1,6 +1,8 @@
-import Descent.Core.Hierarchy
-import Descent.Models.Diamond
-import Descent.Realization.Incidence
+module
+
+public import Descent.Core.Hierarchy
+public import Descent.Models.Diamond
+public import Descent.Realization.Incidence
 
 /-!
 # The diamond code system
@@ -50,6 +52,8 @@ reconstruction limit no relabeling of codewords carries one comparison
 to the other. Conditioning on compatible local states recovers exactly
 the incidence that defect observation discarded.
 -/
+
+@[expose] public section
 
 namespace Descent
 

@@ -1,7 +1,9 @@
-import Descent.Reconstruction.Normalization
-import Descent.Reconstruction.Restricted
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Tactic.Module
+module
+
+public import Descent.Reconstruction.Normalization
+public import Descent.Reconstruction.Restricted
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Tactic.Module
 
 /-!
 # The square
@@ -23,6 +25,8 @@ completely, and the classifications are sharp:
 * reconstruction is an explicit formula (`reconstruct_defect`), not only an
   injectivity statement.
 -/
+
+@[expose] public section
 
 namespace Descent
 

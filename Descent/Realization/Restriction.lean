@@ -1,6 +1,8 @@
-import Descent.Core.Gauge
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Descent.Core.Gauge
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Fintype.Prod
 
 /-!
 # Finite restriction systems
@@ -21,6 +23,8 @@ uniform and the comparison need not be injective --- so the
 identification of defect coordinates with comparison losses is
 established per model, as in `Descent.Models.DiamondCode`.
 -/
+
+@[expose] public section
 
 namespace Descent
 

@@ -1,9 +1,11 @@
-import Descent.Core.Cube
-import Descent.Core.Gauge
-import Descent.Core.Higher
-import Descent.Reconstruction.Normalization
-import Descent.Reconstruction.Restricted
-import Mathlib.Order.Fin.Basic
+module
+
+public import Descent.Core.Cube
+public import Descent.Core.Gauge
+public import Descent.Core.Higher
+public import Descent.Reconstruction.Normalization
+public import Descent.Reconstruction.Restricted
+public import Mathlib.Order.Fin.Basic
 
 /-!
 # Chain contexts
@@ -25,6 +27,8 @@ degenerate cubes retain lower-order data. A claim that a higher mixed defect
 carries irreducible higher interaction must therefore consume a nondegeneracy
 condition on its directions, never a raw list.
 -/
+
+@[expose] public section
 
 namespace Descent
 

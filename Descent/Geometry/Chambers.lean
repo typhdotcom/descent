@@ -1,6 +1,8 @@
-import Descent.Models.Square
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Descent.Models.Square
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Sign chambers of the defect
@@ -19,6 +21,8 @@ supermodularity --- and they cut the space of fields into chambers:
   has defects of both signs (`exists_not_submodular_not_supermodular`).
   No universal sign may be assumed.
 -/
+
+@[expose] public section
 
 namespace Descent
 

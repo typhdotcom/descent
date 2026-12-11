@@ -19,7 +19,7 @@ rev = "v4.37.0-rc1"
 [[require]]
 name = "amalgam"
 git = "https://git.typh.com/typh/amalgam.git"
-rev = "164b1002aa7e09bf5444322213e9b2677968ca51"
+rev = "875bd12f6dbc270e76c99365e3ca9b6200de6f69"
 
 [[lean_lib]]
 name = "Descent"

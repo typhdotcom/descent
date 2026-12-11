@@ -1,9 +1,11 @@
-import Descent.Core.Hierarchy
-import Descent.Core.Higher
-import Descent.Geometry.Kernels
-import Descent.Realization.Realizable
-import Mathlib.Data.PNat.Prime
-import Mathlib.NumberTheory.ArithmeticFunction.Misc
+module
+
+public import Descent.Core.Hierarchy
+public import Descent.Core.Higher
+public import Descent.Geometry.Kernels
+public import Descent.Realization.Realizable
+public import Mathlib.Data.PNat.Prime
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The arithmetic carrier
@@ -33,6 +35,8 @@ place with theorems the abstract level cannot see:
   defect of every arity telescopes into pairwise defects of each entry
   against the product of the entries after it.
 -/
+
+@[expose] public section
 
 namespace Descent
 

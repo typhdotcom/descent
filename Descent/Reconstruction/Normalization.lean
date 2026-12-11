@@ -1,4 +1,6 @@
-import Descent.Core.Gauge
+module
+
+public import Descent.Core.Gauge
 
 /-!
 # Normalization
@@ -13,6 +15,8 @@ Adequacy is a property of the gauge alone: `T` is adequate exactly when no
 nonzero valuation vanishes on `T` (`adequateOn_iff_eq_zero`). Sharp
 classifications for concrete context lattices live with the models.
 -/
+
+@[expose] public section
 
 namespace Descent
 

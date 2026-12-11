@@ -1,5 +1,7 @@
-import Amalgam.System.Binary
-import Descent.Realization.Incidence
+module
+
+public import Amalgam.System.Binary
+public import Descent.Realization.Incidence
 
 /-!
 # Finite restriction systems are Amalgam restriction systems
@@ -28,6 +30,8 @@ the meet as products of both legs' fibers; Amalgam's `fiberFstEquiv`
 fibers them over the left state by the right leg's fiber
 (`compatSigmaFstEquiv`).
 -/
+
+@[expose] public section
 
 namespace Descent
 

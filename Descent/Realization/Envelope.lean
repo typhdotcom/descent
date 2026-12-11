@@ -1,4 +1,6 @@
-import Descent.Realization.FiniteGibbs
+module
+
+public import Descent.Realization.FiniteGibbs
 
 /-!
 # The algebraic envelope of the finite Gibbs laws
@@ -17,6 +19,8 @@ trivial singleton presentation `states r = {r}`, `weight = Z`
 (`IsPositiveValuation.exists_singleton_presentation`): finite-sum
 state-set geometry, by itself, adds no restriction beyond this envelope.
 -/
+
+@[expose] public section
 
 namespace Descent
 

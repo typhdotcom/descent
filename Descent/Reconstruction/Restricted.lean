@@ -1,4 +1,6 @@
-import Descent.Core.Gauge
+module
+
+public import Descent.Core.Gauge
 
 /-!
 # Restricted observation
@@ -15,6 +17,8 @@ Completeness is relative to the pairwise gauge, not absolute. On a context
 system whose gauge is everything --- a chain --- every family, including `∅`,
 is complete.
 -/
+
+@[expose] public section
 
 namespace Descent
 

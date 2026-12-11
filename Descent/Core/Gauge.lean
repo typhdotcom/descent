@@ -1,5 +1,7 @@
-import Descent.Core.Defect
-import Mathlib.Algebra.Group.Subgroup.Ker
+module
+
+public import Descent.Core.Defect
+public import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-!
 # Gauge
@@ -14,6 +16,8 @@ attached to a field is not `K` but its class `[K]` in `Observable R A`.
 Recovering a representative needs normalization data supplied separately, and
 every inverse theorem downstream must say which.
 -/
+
+@[expose] public section
 
 namespace Descent
 

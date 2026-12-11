@@ -1,4 +1,6 @@
-import Descent.Core.Higher
+module
+
+public import Descent.Core.Higher
 
 /-!
 # The full inclusion–exclusion hierarchy
@@ -32,6 +34,8 @@ independent of the presentation (`telescope_perm`). Pairwise disjoint
 families telescope in distributive lattices
 (`telescopic_of_pairwise_disjoint`).
 -/
+
+@[expose] public section
 
 namespace Descent
 

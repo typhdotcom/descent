@@ -1,8 +1,10 @@
-import Descent.Core.Hierarchy
-import Descent.Core.Higher
-import Descent.Realization.Envelope
-import Descent.Realization.Realizable
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Descent.Core.Hierarchy
+public import Descent.Core.Higher
+public import Descent.Realization.Envelope
+public import Descent.Realization.Realizable
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # The diamond
@@ -16,6 +18,8 @@ defect does not descend through the pairwise gauge, and third-order
 information is genuinely new: the surviving equivalence is joint
 pairwise-and-triple defect equality, not pairwise alone.
 -/
+
+@[expose] public section
 
 namespace Descent
 

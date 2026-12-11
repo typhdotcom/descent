@@ -1,6 +1,8 @@
-import Descent.Core.Higher
-import Descent.Realization.Restriction
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Descent.Core.Higher
+public import Descent.Realization.Restriction
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # The pairwise recognition theorem
@@ -30,6 +32,8 @@ the triple defect against `Compat3` --- the abstract hierarchy proves no
 higher order refines the observable, so the triple comparison term and
 triple residue are the last recognition layer.
 -/
+
+@[expose] public section
 
 namespace Descent
 

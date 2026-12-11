@@ -1,7 +1,9 @@
-import Descent.Core.Gauge
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Data.Finset.Sum
+module
+
+public import Descent.Core.Gauge
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Finset.Sum
 
 /-!
 # Finite Gibbs realizations
@@ -40,6 +42,8 @@ the Boltzmann weight `exp (-energy x)`, `mass` is the total weight of a set
 of states, and shifting the energy zero point moves the log-partition by a
 constant field, which is gauge (`defectEquiv_logPartition_shift`).
 -/
+
+@[expose] public section
 
 namespace Descent
 

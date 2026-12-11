@@ -1,9 +1,11 @@
-import Descent.Core.Context
-import Descent.Core.Field
-import Mathlib.Algebra.Group.Hom.Defs
-import Mathlib.Algebra.GroupWithZero.Action.Defs
-import Mathlib.Order.Hom.Lattice
-import Mathlib.Tactic.Abel
+module
+
+public import Descent.Core.Context
+public import Descent.Core.Field
+public import Mathlib.Algebra.Group.Hom.Defs
+public import Mathlib.Algebra.GroupWithZero.Action.Defs
+public import Mathlib.Order.Hom.Lattice
+public import Mathlib.Tactic.Abel
 
 /-!
 # The pairwise defect
@@ -20,6 +22,8 @@ defines, and the results below say what it can do: it is symmetric, it
 annihilates comparable pairs, it is additive in `K`, and it is natural in the
 context system.
 -/
+
+@[expose] public section
 
 namespace Descent
 

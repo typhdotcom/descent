@@ -1,4 +1,6 @@
-import Descent.Realization.Recognition
+module
+
+public import Descent.Realization.Recognition
 
 /-!
 # Observational equivalence and incidence blindness
@@ -39,6 +41,8 @@ over the codomain --- the conditioned profile determines a finite map
 up to relabeling within its fibers. The scalar comparison term is only
 the coarse statistic of the profile's sum against the codomain size.
 -/
+
+@[expose] public section
 
 namespace Descent
 

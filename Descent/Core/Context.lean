@@ -1,4 +1,6 @@
-import Mathlib.Order.Lattice
+module
+
+public import Mathlib.Order.Lattice
 
 /-!
 # Contexts
@@ -15,6 +17,8 @@ The pair `(a, b)` spans a *comparison square* with corners `a ⊓ b`, `a`, `b`,
 `a ⊔ b`. The square is degenerate exactly when `a` and `b` are comparable, and
 that is the case on which every ideal composition law holds trivially.
 -/
+
+@[expose] public section
 
 namespace Descent
 

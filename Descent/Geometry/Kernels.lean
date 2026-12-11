@@ -1,6 +1,8 @@
-import Descent.Geometry.Chambers
-import Descent.Models.Chain
-import Descent.Realization.FiniteGibbs
+module
+
+public import Descent.Geometry.Chambers
+public import Descent.Models.Chain
+public import Descent.Realization.FiniteGibbs
 
 /-!
 # Derived kernels and chamber geometry
@@ -32,6 +34,8 @@ pseudometric on its context lattice from its log-partition representative,
 and the energy zero point --- the constant gauge direction --- does not
 move it.
 -/
+
+@[expose] public section
 
 namespace Descent
 

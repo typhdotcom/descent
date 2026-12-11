@@ -1,7 +1,9 @@
-import Descent.Geometry.Chambers
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Algebra.Order.Star.Real
-import Mathlib.LinearAlgebra.Matrix.PosDef
+module
+
+public import Descent.Geometry.Chambers
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Definiteness of the sampled defect matrix
@@ -33,6 +35,8 @@ conditional negativity forces the defect matrix to vanish
 determines a chamber; which geometry appears depends on the sampled
 observable consumed.
 -/
+
+@[expose] public section
 
 namespace Descent
 

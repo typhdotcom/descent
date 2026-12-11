@@ -1,8 +1,10 @@
-import Descent.Models.Chain
-import Descent.Models.Square
-import Descent.Realization.FiniteGibbs
-import Mathlib.Analysis.Real.Cardinality
-import Mathlib.Data.Set.Countable
+module
+
+public import Descent.Models.Chain
+public import Descent.Models.Square
+public import Descent.Realization.FiniteGibbs
+public import Mathlib.Analysis.Real.Cardinality
+public import Mathlib.Data.Set.Countable
 
 /-!
 # Realizability
@@ -37,6 +39,8 @@ The results separate the axes of the inverse problem:
   realizations share a log-partition (`exists_logPartition_eq_of_ne`) and
   distinct fields share defect data (`exists_defectEquiv_logPartition_ne`).
 -/
+
+@[expose] public section
 
 namespace Descent
 

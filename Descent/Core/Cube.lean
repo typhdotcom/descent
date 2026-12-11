@@ -1,7 +1,9 @@
-import Descent.Core.Defect
-import Mathlib.Algebra.Module.Defs
-import Mathlib.Data.List.Perm.Basic
-import Mathlib.Data.List.Sublists
+module
+
+public import Descent.Core.Defect
+public import Mathlib.Algebra.Module.Defs
+public import Mathlib.Data.List.Perm.Basic
+public import Mathlib.Data.List.Sublists
 
 /-!
 # Comparison cubes
@@ -20,6 +22,8 @@ definition. Everything up to the bridge consumes only `⊔` and works over a
 `mixedDiff_pair_inf` identifies the order-2 mixed difference based at the meet
 with the pairwise defect, up to the sign fixed in `Descent.Core.Defect`.
 -/
+
+@[expose] public section
 
 namespace Descent
 

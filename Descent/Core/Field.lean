@@ -1,4 +1,6 @@
-import Mathlib.Algebra.Group.Pi.Basic
+module
+
+public import Mathlib.Algebra.Group.Pi.Basic
 
 /-!
 # Context fields
@@ -12,6 +14,8 @@ Fields inherit their additive structure pointwise from the target, which is
 what makes the defect operator of `Descent.Core.Defect` a homomorphism and its
 kernel a subgroup.
 -/
+
+@[expose] public section
 
 namespace Descent
 
