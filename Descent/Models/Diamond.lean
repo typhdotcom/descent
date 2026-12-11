@@ -118,7 +118,7 @@ theorem exists_defectEquiv_defect3_ne :
 gauge: the height valuation is invisible to pairwise observation and
 visible to cumulative observation. -/
 theorem gauge3_lt_gauge : gauge3 Diamond ℤ < gauge Diamond ℤ := by
-  rw [SetLike.lt_iff_le_and_exists]
+  rw [IsConcreteLE.lt_iff_le_and_exists]
   refine ⟨inf_le_left, height, mem_gauge_iff.mpr isValuation_height, fun h => ?_⟩
   have h3 := (mem_gauge3_iff.mp h).2 x y z
   rw [defect3_height] at h3

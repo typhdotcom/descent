@@ -87,7 +87,7 @@ theorem mass_eq_zero_iff {s : Finset Ω} : X.mass s = 0 ↔ s = ∅ := by
   constructor
   · intro h
     by_contra hs
-    exact (X.mass_pos (Finset.nonempty_iff_ne_empty.mpr hs)).ne' h
+    exact (X.mass_pos (Finset.ne_empty_iff_nonempty.mp hs)).ne' h
   · rintro rfl
     simp [mass]
 
@@ -139,10 +139,8 @@ noncomputable def logPartition : ContextField R ℝ :=
 distributive lattice of finite sets. -/
 def statesHom : LatticeHom R (Finset Ω) where
   toFun := X.states
-  map_sup' a b := by
-    rw [X.states_sup, Finset.sup_eq_union]
-  map_inf' a b := by
-    rw [X.states_inf, Finset.inf_eq_inter]
+  map_sup' a b := X.states_sup a b
+  map_inf' a b := X.states_inf a b
 
 @[simp]
 theorem statesHom_apply (r : R) : X.statesHom r = X.states r :=

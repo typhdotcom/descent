@@ -219,7 +219,7 @@ theorem meetKernel_divisorCount (a b : Arith) :
     meetKernel divisorCount a b = ((divisorSet a ∆ divisorSet b).card : ℝ) := by
   have hsplit : (divisorSet a ∆ divisorSet b).card
       = (divisorSet a \ divisorSet b).card + (divisorSet b \ divisorSet a).card := by
-    rw [symmDiff_def, Finset.sup_eq_union]
+    rw [symmDiff_def]
     exact Finset.card_union_of_disjoint disjoint_sdiff_sdiff
   have ha := congrArg (Nat.cast : ℕ → ℝ)
     (Finset.card_sdiff_add_card_inter (divisorSet a) (divisorSet b))

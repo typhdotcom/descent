@@ -14,12 +14,12 @@ autoImplicit = false
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.34.1"
+rev = "v4.37.0-rc1"
 
 [[require]]
 name = "amalgam"
 git = "https://git.typh.com/typh/amalgam.git"
-rev = "c8bf07354a12831b11031faff3c5003740482ba3"
+rev = "164b1002aa7e09bf5444322213e9b2677968ca51"
 
 [[lean_lib]]
 name = "Descent"
